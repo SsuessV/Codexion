@@ -6,14 +6,14 @@
 /*   By: suyoun <suyoun@student.42vienna.com>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 12:41:20 by suyoun            #+#    #+#             */
-/*   Updated: 2026/12/17 12:41:24 by suyoun           ###   ########.fr       */
+/*   Updated: 2026/12/17 12:42:25 by suyoun           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 
 #include "codexion.h"
 
-int main(int argc char **argv)
+int	main(int argc char **argv)
 {
 
 }
